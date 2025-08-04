@@ -54,8 +54,8 @@ importers:
         specifier: ^5.2.1
         version: 5.2.1
       lucide-astro:
-        specifier: ^0.483.0
-        version: 0.483.0(astro@5.5.2(@types/node@22.13.11)(jiti@2.4.2)(lightningcss@1.28.2)(rollup@4.35.0)(terser@5.37.0)(tsx@4.19.3)(typescript@5.8.2)(yaml@2.7.0))
+        specifier: ^0.536.0
+        version: 0.536.0(astro@5.5.2(@types/node@22.13.11)(jiti@2.4.2)(lightningcss@1.28.2)(rollup@4.35.0)(terser@5.37.0)(tsx@4.19.3)(typescript@5.8.2)(yaml@2.7.0))
       tailwindcss:
         specifier: ^3.4.17
         version: 3.4.17
@@ -90,6 +90,9 @@ packages:
 
   '@astrojs/compiler@2.11.0':
     resolution: {integrity: sha512-zZOO7i+JhojO8qmlyR/URui6LyfHJY6m+L9nwyX5GiKD78YoRaZ5tzz6X0fkl+5bD3uwlDHayf6Oe8Fu36RKNg==}
+
+  '@astrojs/compiler@2.12.2':
+    resolution: {integrity: sha512-w2zfvhjNCkNMmMMOn5b0J8+OmUaBL1o40ipMvqcG6NRpdC+lKxmTi48DT8Xw0SzJ3AfmeFLB45zXZXtmbsjcgw==}
 
   '@astrojs/internal-helpers@0.6.1':
     resolution: {integrity: sha512-l5Pqf6uZu31aG+3Lv8nl/3s4DbUzdlxTWDof4pEpto6GUJNhhCbelVi9dEyurOVyqaelwmS9oSyOWOENSfgo9A==}
@@ -1551,8 +1554,8 @@ packages:
     resolution: {integrity: sha512-123qHRfJBmo2jXDbo/a5YOQrJoHF/GNQTLzQ5+IdK5pWpceK17yRc6ozlWd25FxvGKQbIUs91fDFkXmDHTKcyA==}
     engines: {node: 20 || >=22}
 
-  lucide-astro@0.483.0:
-    resolution: {integrity: sha512-YqP9te1PIzd9+4+eksuuymNCJE9+9Rg7zgExNn0RPZ9r4vKPan1Mu1H0q3rM2gZtLp1ic9nvoT7/VjoKuWzgGw==}
+  lucide-astro@0.536.0:
+    resolution: {integrity: sha512-IwXWlXXI4hfChRN2L3x4TyYD7axkktoljLp5Ej4m8HC3DiWh2QVdhfxwn4IUuaVYMRENoWFiDVdjKaDyyOfSdQ==}
     peerDependencies:
       astro: '>=2.7.1'
 
@@ -2762,6 +2765,9 @@ snapshots:
       - prettier-plugin-astro
 
   '@astrojs/compiler@2.11.0': {}
+
+  '@astrojs/compiler@2.12.2':
+    optional: true
 
   '@astrojs/internal-helpers@0.6.1': {}
 
@@ -4353,7 +4359,7 @@ snapshots:
 
   lru-cache@11.0.2: {}
 
-  lucide-astro@0.483.0(astro@5.5.2(@types/node@22.13.11)(jiti@2.4.2)(lightningcss@1.28.2)(rollup@4.35.0)(terser@5.37.0)(tsx@4.19.3)(typescript@5.8.2)(yaml@2.7.0)):
+  lucide-astro@0.536.0(astro@5.5.2(@types/node@22.13.11)(jiti@2.4.2)(lightningcss@1.28.2)(rollup@4.35.0)(terser@5.37.0)(tsx@4.19.3)(typescript@5.8.2)(yaml@2.7.0)):
     dependencies:
       astro: 5.5.2(@types/node@22.13.11)(jiti@2.4.2)(lightningcss@1.28.2)(rollup@4.35.0)(terser@5.37.0)(tsx@4.19.3)(typescript@5.8.2)(yaml@2.7.0)
 
@@ -4924,7 +4930,7 @@ snapshots:
 
   prettier-plugin-astro@0.14.1:
     dependencies:
-      '@astrojs/compiler': 2.11.0
+      '@astrojs/compiler': 2.12.2
       prettier: 3.5.3
       sass-formatter: 0.7.9
     optional: true
